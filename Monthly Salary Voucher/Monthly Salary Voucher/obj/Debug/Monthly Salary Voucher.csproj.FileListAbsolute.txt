@@ -1,0 +1,8 @@
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\bin\Debug\Monthly Salary Voucher.exe.config
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\bin\Debug\Monthly Salary Voucher.exe
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\bin\Debug\Monthly Salary Voucher.pdb
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\obj\Debug\Monthly Salary Voucher.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\obj\Debug\Monthly Salary Voucher.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\obj\Debug\Monthly Salary Voucher.exe
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\obj\Debug\Monthly Salary Voucher.pdb
+C:\Users\HP\Desktop\Monthly-Salary-Voucher-Calculation-Application---Enheritance\Monthly Salary Voucher\Monthly Salary Voucher\obj\Debug\Monthly Salary Voucher.exe.config
